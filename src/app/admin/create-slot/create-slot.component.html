@@ -1,0 +1,54 @@
+<div class="container">
+
+  <mat-card class="card">
+
+    <h2>Create Time Slot</h2>
+
+    <mat-form-field appearance="outline" class="full-width">
+
+      <mat-label>Date</mat-label>
+
+      <input
+        matInput
+        type="date"
+        [(ngModel)]="slotData.date">
+
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+
+      <mat-label>Start Time</mat-label>
+
+      <input
+        matInput
+        type="number"
+        placeholder="9"
+        [(ngModel)]="slotData.startTime">
+
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+
+      <mat-label>End Time</mat-label>
+
+      <input
+        matInput
+        type="number"
+        placeholder="10"
+        [(ngModel)]="slotData.endTime">
+
+    </mat-form-field>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="createSlot()">
+
+      Create Slot
+    </button>
+
+    <p>{{message}}</p>
+
+  </mat-card>
+
+</div>

@@ -1,0 +1,13 @@
+.spacer {
+  flex: 1 1 auto;
+}
+
+.dashboard-container {
+  padding: 30px;
+  font-weight: 100;
+  color: #fff;
+}
+
+.dashboard-card {
+  padding: 30px;
+}
