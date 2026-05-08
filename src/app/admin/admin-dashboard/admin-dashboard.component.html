@@ -1,0 +1,49 @@
+<mat-toolbar color="primary">
+
+  <span>Admin Dashboard</span>
+
+  <span class="spacer"></span>
+
+  <button
+    mat-button
+    routerLink="/admin/create-slot">
+
+    Create Slot
+  </button>
+
+  <button
+    mat-button
+    routerLink="/admin/pending-appointments">
+
+    Pending Appointments
+  </button>
+
+</mat-toolbar>
+
+<div class="dashboard-container">
+
+  <div class="dashboard-grid">
+
+    <mat-card class="dashboard-card">
+
+      <h2>Create Slots</h2>
+
+      <p>
+        Add appointment time slots for users.
+      </p>
+
+    </mat-card>
+
+    <mat-card class="dashboard-card">
+
+      <h2>Manage Appointments</h2>
+
+      <p>
+        Approve or reject pending appointments.
+      </p>
+
+    </mat-card>
+
+  </div>
+
+</div>

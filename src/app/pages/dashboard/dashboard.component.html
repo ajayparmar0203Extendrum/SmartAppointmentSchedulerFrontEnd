@@ -1,0 +1,43 @@
+<mat-toolbar color="primary">
+
+  <span>Smart Appointment Scheduler</span>
+
+  <span class="spacer"></span>
+
+  <button
+    mat-button
+    routerLink="/appointments">
+
+    Book Appointment
+  </button>
+
+  <button
+    mat-button
+    routerLink="/my-appointments">
+
+    My Appointments
+  </button>
+
+  <button
+    mat-raised-button
+    color="warn"
+    (click)="logout()">
+
+    Logout
+  </button>
+
+</mat-toolbar>
+
+<div class="dashboard-container">
+
+  <mat-card>
+
+    <h1>Dashboard</h1>
+
+    <p>
+      Welcome to Smart Appointment Scheduler
+    </p>
+
+  </mat-card>
+
+</div>

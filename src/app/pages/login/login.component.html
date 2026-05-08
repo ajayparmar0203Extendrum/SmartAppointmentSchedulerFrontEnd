@@ -1,0 +1,40 @@
+<div class="login-container">
+
+  <mat-card class="login-card">
+
+    <h2 class="title" style="color: aliceblue;">Login</h2>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Email</mat-label>
+
+      <input
+        matInput
+        type="email"
+        [(ngModel)]="loginData.email">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Password</mat-label>
+
+      <input
+        matInput
+        type="password"
+        [(ngModel)]="loginData.password">
+    </mat-form-field>
+
+    <button
+      mat-raised-button
+      color="primary"
+      class="full-width"
+      (click)="onLogin()">
+
+      Login
+    </button>
+
+    <p class="error" style="color:red;">
+      {{errorMessage}}
+    </p>
+
+  </mat-card>
+
+</div>

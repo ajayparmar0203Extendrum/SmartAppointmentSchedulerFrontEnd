@@ -1,0 +1,97 @@
+<div class="container">
+
+  <mat-card>
+
+    <h2>Pending Appointments</h2>
+
+    <table
+      mat-table
+      [dataSource]="appointments"
+      class="full-width-table mat-elevation-z8">
+
+      <ng-container matColumnDef="id">
+
+        <th mat-header-cell *matHeaderCellDef>
+          ID
+        </th>
+
+        <td mat-cell *matCellDef="let element">
+          {{element.id}}
+        </td>
+
+      </ng-container>
+
+      <ng-container matColumnDef="userId">
+
+        <th mat-header-cell *matHeaderCellDef>
+          User
+        </th>
+
+        <td mat-cell *matCellDef="let element">
+          {{element.userId}}
+        </td>
+
+      </ng-container>
+
+      <ng-container matColumnDef="timeSlotId">
+
+        <th mat-header-cell *matHeaderCellDef>
+          Slot
+        </th>
+
+        <td mat-cell *matCellDef="let element">
+          {{element.timeSlotId}}
+        </td>
+
+      </ng-container>
+
+      <ng-container matColumnDef="status">
+
+        <th mat-header-cell *matHeaderCellDef>
+          Status
+        </th>
+
+        <td mat-cell *matCellDef="let element">
+          {{element.status}}
+        </td>
+
+      </ng-container>
+
+      <ng-container matColumnDef="actions">
+
+        <th mat-header-cell *matHeaderCellDef>
+          Actions
+        </th>
+
+        <td mat-cell *matCellDef="let element">
+
+          <button
+            mat-raised-button
+            color="primary"
+            (click)="approveAppointment(element.timeSlotId)">
+
+            Approve
+          </button>
+
+          <button
+            mat-raised-button
+            color="warn"
+            (click)="rejectAppointment(element.timeSlotId)"
+            style="margin-left: 10px;">
+
+            Reject
+          </button>
+
+        </td>
+
+      </ng-container>
+
+      <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+
+      <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+    </table>
+
+  </mat-card>
+
+</div>

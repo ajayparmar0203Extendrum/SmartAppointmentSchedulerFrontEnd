@@ -1,0 +1,61 @@
+<div class="container">
+
+  <mat-card class="appointment-card">
+
+    <h2>Book Appointment</h2>
+
+    <mat-form-field appearance="outline" class="full-width">
+
+      <mat-label>Select Date</mat-label>
+
+      <input
+        matInput
+        [matDatepicker]="picker"
+        [(ngModel)]="selectedDate">
+
+      <mat-datepicker-toggle
+        matIconSuffix
+        [for]="picker">
+      </mat-datepicker-toggle>
+
+      <mat-datepicker #picker></mat-datepicker>
+
+    </mat-form-field>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="getSlots()">
+
+      Get Available Slots
+    </button>
+
+    <div class="slot-container">
+
+      <mat-card
+        class="slot-card"
+        *ngFor="let slot of timeSlots">
+
+        <h3>{{slot.startTime}}</h3>
+
+        <p>{{slot.endTime}}</p>
+
+        <button
+          mat-raised-button
+          color="accent"
+          (click)="bookSlot(slot.id)">
+
+          Book
+        </button>
+
+      </mat-card>
+
+    </div>
+
+    <p class="message">
+      {{message}}
+    </p>
+
+  </mat-card>
+
+</div>
